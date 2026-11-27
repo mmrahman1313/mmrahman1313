@@ -16,10 +16,7 @@ import Disclaimer from "./components/Disclaimer";
 import PreLoader from "./components/Preloader";
 import { Tooltip } from "./components/Tooltip";
 import WorkingProcess from "./components/WorkingProcess";
-import { createRequire } from 'module';
 
-var require = createRequire(import.meta.url);
-var module = { exports: {} };
 
 function App() {
   const classicHeader = commonConfig.classicHeader;
